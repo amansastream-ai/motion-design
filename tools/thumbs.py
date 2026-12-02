@@ -178,6 +178,20 @@ SERIES = {
         'tag': 'SPORT',
         'accent': C_STEEL if False else (110, 160, 220),
     },
+    'police-tiktok': {
+        'imgs': ['image-search/pt-tiktok-afrique.jpg', 'image-search/pt-police.jpg'],
+        'title': ['POLICE VS', 'TIKTOK'],
+        'sub': 'CONTENUS : RETRAIT EXIGÉ',
+        'tag': 'SOCIÉTÉ',
+        'accent': C_RED,
+    },
+    'police-tiktok-B': {
+        'imgs': ['image-search/pt-police.jpg', 'image-search/pg-yoff-quai.jpg'],
+        'title': ['3 EXIGENCES', 'DE LA POLICE'],
+        'sub': 'ÉMIGRATION : PLATEFORMES SAISIES',
+        'tag': 'SOCIÉTÉ',
+        'accent': (110, 160, 220),
+    },
 }
 
 
