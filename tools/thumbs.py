@@ -192,6 +192,22 @@ SERIES = {
         'tag': 'SOCIÉTÉ',
         'accent': (110, 160, 220),
     },
+    'caf-awards': {
+        'imgs': ['image-search/s-lection-s-n-gal-championne-can-2025-c--1.jpg',
+                 'image-search/caf-awards-2026-hakimi-troph-e-joueur-af-5.jpg'],
+        'title': ['LE SÉNÉGAL', 'BREDOUILLE À LAGOS'],
+        'sub': 'CAF AWARDS : LE MAROC RAFLE TOUT',
+        'tag': 'SPORT',
+        'accent': C_RED,
+    },
+    'caf-awards-B': {
+        'imgs': ['image-search/caf-awards-2026-hakimi-troph-e-joueur-af-4.webp',
+                 'image-search/s-lection-s-n-gal-championne-can-2025-c--1.jpg'],
+        'title': ['LA DATE', 'QUI CHANGE TOUT'],
+        'sub': 'VOTE AVANT LE VERDICT DU TAS',
+        'tag': 'SPORT',
+        'accent': (110, 160, 220),
+    },
 }
 
 
